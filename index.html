@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Site de démonstration d'une boulangerie-pâtisserie fictive à Dunkerque.">
+<meta name="theme-color" content="#4a2c1a">
+<title>La Mie du Beffroi – Boulangerie-pâtisserie à Dunkerque (site de démonstration)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'8'%20fill%3D'%234a2c1a'%2F%3E%3Ccircle%20cx%3D'16'%20cy%3D'16'%20r%3D'7'%20fill%3D'%2523fff'%2F%3E%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+.demo{background:#111;color:#fff;text-align:center;padding:8px 14px;font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:8px;background:#fff;padding:8px;z-index:9}
+header .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+section{padding:72px 0}
+h1,h2,h3{line-height:1.15;margin-top:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.lead{max-width:640px;margin:0 0 36px;font-size:17px}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:1fr 1fr}
+.btn{display:inline-block;text-decoration:none;border:0;padding:14px 24px;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit}
+.btn[disabled]{cursor:not-allowed;opacity:.75}
+.stars{letter-spacing:2px}
+blockquote{margin:0}
+.map{display:block;width:100%;height:auto;border-radius:16px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px 8px;vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:11px 12px;font:inherit;border-radius:8px}
+textarea{min-height:96px;resize:vertical}
+footer{padding:28px 0;text-align:center;font-size:14px}
+.hero-art svg{display:block;width:100%;height:auto}
+@media (max-width:860px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.g2,.hero-grid{grid-template-columns:1fr!important}.hero-grid{padding-top:48px!important;padding-bottom:48px!important}section{padding:56px 0}}
+@media (max-width:540px){.g3,.g4{grid-template-columns:1fr}nav ul{gap:14px}header .nav{padding:10px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--brown:#4a2c1a;--crust:#8a4a12;--cream:#fbf4e8;--wheat:#f1dfc0;--rose:#b0432e;--muted:#6d5545}
+body{background:var(--cream);color:var(--brown);font-family:Georgia,"Times New Roman",serif}
+header{background:var(--cream);border-bottom:1px solid #e6d3b5}
+.brand{font-size:24px;letter-spacing:.3px}
+.logo{font-size:28px}
+nav a{font-family:system-ui,sans-serif;font-size:14px;letter-spacing:.4px;text-transform:uppercase}
+.btn{background:var(--brown);color:#fff8ec;border-radius:999px;font-family:system-ui,sans-serif}
+.btn.light{background:#fff8ec;color:var(--brown)}
+.hero{background:radial-gradient(circle at 85% 20%,#f6e2bf 0,#f6e2bf 28%,transparent 29%),linear-gradient(180deg,#fbf4e8,#f3e3c8)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding-top:70px;padding-bottom:70px}
+.kicker{font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:2.5px;font-size:12px;color:var(--crust);font-weight:700}
+h1{font-size:clamp(40px,6vw,68px);font-weight:400;margin:14px 0 18px}
+h1 em{color:var(--crust)}
+.hero p{font-size:19px;color:var(--muted);max-width:500px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+h2{font-weight:400}
+.lead{color:var(--muted)}
+.card{background:#fffaf1;border:1px solid #ead8bb;border-radius:22px 22px 22px 4px;padding:24px;text-align:center}
+.card svg{height:110px;width:auto}
+.card h3{margin:10px 0 6px;font-weight:400;font-size:22px}
+.card p{margin:0;color:var(--muted);font-family:system-ui,sans-serif;font-size:15px}
+.price{font-family:system-ui,sans-serif;font-weight:700;color:var(--crust);margin-top:10px}
+.menu{background:var(--brown);color:#fbeedb}
+.menu .lead{color:#e2cba9}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.menu h3{font-weight:400;font-size:24px;color:#f2c27b;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:8px}
+.menu li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.18);list-style:none}
+.menu ul{padding:0;margin:0}
+.menu .dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.35);margin-bottom:6px}
+.note{font-family:system-ui,sans-serif;font-size:14px}
+.rev{background:#fffaf1;border-radius:18px;padding:24px;box-shadow:0 8px 24px rgba(74,44,26,.06)}
+.rev .stars{color:var(--crust)}
+.rev p{font-style:italic}
+.who{font-family:system-ui,sans-serif;font-weight:700;font-size:14px}
+.tag{display:inline-block;font-family:system-ui,sans-serif;font-size:12px;background:var(--wheat);padding:3px 8px;border-radius:6px;margin-top:10px}
+.infos{background:var(--wheat)}
+.hours td{border-bottom:1px solid #dcc49e}
+.formbox{background:#fffaf1;border:1px solid #ead8bb;border-radius:18px;padding:24px;font-family:system-ui,sans-serif}
+.formbox input,.formbox select,.formbox textarea{border:1px solid #d8c2a0;background:#fff}
+.cta{background:var(--rose);color:#fff;text-align:center}
+.cta p{max-width:600px;margin:0 auto 22px}
+footer{background:var(--brown);color:#e8d3b4;font-family:system-ui,sans-serif}
+@media (max-width:860px){.menu-cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="demo" role="note">Site de démonstration – entreprise fictive</div>
+
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo" aria-hidden="true">🌾</span> La Mie du Beffroi</a>
+<nav aria-label="Navigation principale"><ul><li><a href="#produits">Produits</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#avis">Avis</a></li><li><a href="#infos">Horaires</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="contenu">
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<div class="kicker">Boulangerie · Pâtisserie · Dunkerque (fictive)</div>
+<h1>Le pain chaud, <em>chaque matin</em>, au pied du beffroi.</h1>
+<p>Pains au levain, viennoiseries pur beurre et pâtisseries de saison, façonnés à la main. Une boulangerie imaginaire créée pour un modèle de site vitrine.</p>
+<div class="actions"><a class="btn" href="#tarifs">Voir nos produits</a><a class="btn light" style="border:1px solid #d8c2a0" href="#infos">Horaires et accès</a></div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 420 340">
+<ellipse cx="210" cy="300" rx="170" ry="18" fill="#e2c79c"/>
+<!-- baguette -->
+<g transform="rotate(-18 210 200)">
+<rect x="40" y="180" width="340" height="62" rx="31" fill="#d99a4e"/>
+<rect x="40" y="180" width="340" height="30" rx="15" fill="#e8b46a" opacity=".7"/>
+<g stroke="#f6dcae" stroke-width="7" stroke-linecap="round"><path d="M100 192 l22 34"/><path d="M160 192 l22 34"/><path d="M220 192 l22 34"/><path d="M280 192 l22 34"/></g>
+</g>
+<!-- boule -->
+<circle cx="130" cy="150" r="78" fill="#c9863f"/>
+<path d="M130 72 a78 78 0 0 1 60 128" fill="#d99a55" opacity=".5"/>
+<g stroke="#f3d7a6" stroke-width="6" fill="none" stroke-linecap="round"><path d="M95 120 q35 20 70 0"/><path d="M85 155 q45 25 90 0"/></g>
+<!-- croissant -->
+<g transform="translate(250 70)">
+<path d="M10 90 C20 30 110 10 140 70 C120 60 100 70 95 95 C80 70 50 75 40 105 C30 100 18 98 10 90Z" fill="#e0a14f"/>
+<path d="M40 105 C50 75 80 70 95 95" stroke="#b8742c" stroke-width="3" fill="none"/>
+<path d="M60 40 C75 60 80 75 78 92" stroke="#b8742c" stroke-width="3" fill="none"/>
+<path d="M100 35 C105 55 105 70 100 85" stroke="#b8742c" stroke-width="3" fill="none"/>
+</g>
+<!-- wheat -->
+<g stroke="#b5651d" stroke-width="3" fill="#e9c27a"><path d="M370 300 L390 200" fill="none"/>
+<ellipse cx="392" cy="196" rx="6" ry="12"/><ellipse cx="382" cy="214" rx="6" ry="12" transform="rotate(-30 382 214)"/><ellipse cx="398" cy="220" rx="6" ry="12" transform="rotate(30 398 220)"/><ellipse cx="378" cy="238" rx="6" ry="12" transform="rotate(-30 378 238)"/><ellipse cx="394" cy="244" rx="6" ry="12" transform="rotate(30 394 244)"/></g>
+</svg>
+</div>
+</div></section>
+
+<section id="produits"><div class="wrap">
+<h2>Nos spécialités</h2>
+<p class="lead">Une sélection présentée à titre d'exemple.</p>
+<div class="grid g4">
+<article class="card"><svg viewBox="0 0 120 80" aria-hidden="true"><g transform="rotate(-15 60 40)"><rect x="8" y="28" width="104" height="24" rx="12" fill="#d99a4e"/><g stroke="#f6dcae" stroke-width="3" stroke-linecap="round"><path d="M30 32l8 14"/><path d="M52 32l8 14"/><path d="M74 32l8 14"/></g></g></svg><h3>Baguette tradition</h3><p>Farine française, fermentation lente, croûte dorée.</p><div class="price">1,30 €</div></article>
+<article class="card"><svg viewBox="0 0 120 80" aria-hidden="true"><circle cx="60" cy="42" r="32" fill="#b8742c"/><path d="M42 30q18 10 36 0M38 46q22 12 44 0" stroke="#f3d7a6" stroke-width="3" fill="none"/></svg><h3>Pain au levain</h3><p>Levain naturel, mie alvéolée et goût légèrement acidulé.</p><div class="price">4,20 €</div></article>
+<article class="card"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M15 62 C22 22 95 10 108 52 C92 46 80 52 76 66 C66 50 44 54 36 70 C28 68 20 66 15 62Z" fill="#e0a14f"/></svg><h3>Croissant pur beurre</h3><p>Feuilletage maison, beurre AOP, cuit chaque matin.</p><div class="price">1,40 €</div></article>
+<article class="card"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="30" y="36" width="60" height="34" rx="6" fill="#f3d7a6"/><path d="M30 42 q30 -22 60 0" fill="#c8553d"/><circle cx="60" cy="24" r="7" fill="#8e2f2f"/></svg><h3>Pâtisseries</h3><p>Tartes, éclairs et entremets selon la saison.</p><div class="price">dès 3,50 €</div></article>
+</div></div></section>
+
+<section class="menu" id="tarifs"><div class="wrap">
+<h2>Tarifs indicatifs</h2>
+<p class="lead">Prix fictifs de démonstration.</p>
+<div class="menu-cols">
+<div><h3>Boulangerie</h3><ul>
+<li><span>Baguette tradition</span><span class="dots"></span><span>1,30 €</span></li>
+<li><span>Pain au levain (500 g)</span><span class="dots"></span><span>4,20 €</span></li>
+<li><span>Pain de campagne</span><span class="dots"></span><span>3,80 €</span></li>
+<li><span>Fougasse aux olives</span><span class="dots"></span><span>3,50 €</span></li>
+</ul></div>
+<div><h3>Viennoiseries &amp; pâtisserie</h3><ul>
+<li><span>Croissant pur beurre</span><span class="dots"></span><span>1,40 €</span></li>
+<li><span>Pain au chocolat</span><span class="dots"></span><span>1,60 €</span></li>
+<li><span>Éclair au chocolat</span><span class="dots"></span><span>3,50 €</span></li>
+<li><span>Tarte aux pommes (6 pers.)</span><span class="dots"></span><span>16,00 €</span></li>
+</ul></div>
+</div>
+<p class="note">Tarifs indicatifs, non contractuels.</p>
+</div></section>
+
+<section id="avis"><div class="wrap">
+<h2>Ce qu'en disent nos clients</h2>
+<p class="lead">Avis <strong>fictifs donnés comme exemples</strong> pour la démonstration.</p>
+<div class="grid g3">
+<article class="rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p>« La meilleure baguette tradition du quartier, croustillante tous les matins. »</p><div class="who">Marie D.</div><span class="tag">Avis d'exemple</span></article>
+<article class="rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><p>« Les croissants pur beurre sont feuilletés comme on les aime. Accueil adorable. »</p><div class="who">Thomas B.</div><span class="tag">Avis d'exemple</span></article>
+<article class="rev"><div class="stars" aria-label="4 étoiles sur 5">★★★★☆</div><p>« Gâteau d'anniversaire commandé sur mesure, très beau et délicieux. »</p><div class="who">Nadia K.</div><span class="tag">Avis d'exemple</span></article>
+</div></div></section>
+
+<section class="infos" id="infos"><div class="wrap grid g2">
+<div>
+<h2>Horaires et accès</h2>
+<table class="hours">
+<tr><td>Mardi – Vendredi</td><td>6 h 30 – 19 h 30</td></tr>
+<tr><td>Samedi</td><td>6 h 30 – 19 h</td></tr>
+<tr><td>Dimanche</td><td>7 h – 13 h</td></tr>
+<tr><td>Lundi</td><td>Fermé</td></tr>
+</table>
+<p><strong>Adresse fictive :</strong> 2 place de l'Exemple, 59140 Dunkerque<br><strong>Téléphone fictif :</strong> 03 00 00 00 00</p>
+</div>
+<div><svg class="map" viewBox="0 0 480 300" role="img" aria-label="Carte schématique de l'emplacement fictif à Dunkerque">
+<rect width="480" height="300" fill="#fbf4e8"/>
+<path d="M0 250 C120 230 200 270 320 245 S440 230 480 240 L480 300 L0 300Z" fill="#b5651d" opacity=".25"/>
+<g stroke="#fffaf1" stroke-width="10" fill="none" stroke-linecap="round">
+<path d="M-10 80 L490 120"/><path d="M-10 190 L490 170"/><path d="M120 -10 L150 310"/><path d="M330 -10 L300 310"/>
+</g>
+<g stroke="#fffaf1" stroke-width="4" fill="none"><path d="M-10 30 L490 50"/><path d="M230 -10 L240 310"/><path d="M420 -10 L410 310"/></g>
+<g fill="#fffaf1" opacity=".55"><rect x="30" y="100" width="60" height="60" rx="4"/><rect x="170" y="100" width="45" height="50" rx="4"/><rect x="360" y="60" width="40" height="40" rx="4"/><rect x="30" y="205" width="70" height="30" rx="4"/><rect x="340" y="200" width="50" height="35" rx="4"/></g>
+<g transform="translate(300 150)"><path d="M0 0 C-18 -22 -26 -32 -26 -46 A26 26 0 1 1 26 -46 C26 -32 18 -22 0 0Z" fill="#b5651d" stroke="#fff" stroke-width="3"/><circle cx="0" cy="-46" r="9" fill="#fff"/></g>
+<text x="16" y="24" font-family="system-ui,sans-serif" font-size="13" fill="#333" opacity=".7">Dunkerque — emplacement fictif</text>
+</svg></div>
+</div></section>
+
+<section id="contact"><div class="wrap grid g2">
+<div>
+<h2>Commandes et contact</h2>
+<p class="lead">Gâteaux sur commande, plateaux pour vos événements. Ce formulaire de démonstration n'envoie aucune donnée.</p>
+<p><a class="btn" href="tel:+33300000000">Appeler le 03 00 00 00 00</a></p>
+</div>
+<form class="formbox" onsubmit="return false" aria-describedby="demo-form">
+<label for="b-nom">Nom</label><input id="b-nom" autocomplete="off">
+<label for="b-date">Date souhaitée</label><input id="b-date" type="date">
+<label for="b-msg">Votre commande</label><textarea id="b-msg"></textarea>
+<p id="demo-form" class="note" style="color:#6d5545">Démo : ce formulaire est désactivé et n'envoie rien.</p>
+<button class="btn" type="button" disabled>Envoyer (démo désactivée)</button>
+</form>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<h2>Une commande pour ce week-end ?</h2>
+<p>Passez commande de vos pains et pâtisseries à l'avance. (Site de démonstration : aucune commande réelle.)</p>
+<a class="btn light" href="#contact">Commander</a>
+</div></section>
+</main>
+<footer><div class="wrap">Site de démonstration – entreprise fictive. La Mie du Beffroi est un nom inventé ; coordonnées fictives.</div></footer>
+
+</body>
+</html>
